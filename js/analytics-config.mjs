@@ -4,6 +4,9 @@ export const analyticsConfig = {
   enabled: true,
   measurementId: 'G-GYF79S5CW7',
   pages: {
+"/blog/how-casa-de-sam-will-combine-safety-home-and-community.html": {"path": "/blog/how-casa-de-sam-will-combine-safety-home-and-community.html", "title": "How Casa de SAM Plans to Combine Safety, Home, and Community | Casa de SAM Blog"},
+"/blog/residential-community-for-autistic-adults-in-paraguay.html": {"path": "/blog/residential-community-for-autistic-adults-in-paraguay.html", "title": "What Could a Residential Community for Autistic Adults Look Like in Paraguay? | Casa de SAM Blog"},
+"/blog/why-local-culture-matters-in-disability-services.html": {"path": "/blog/why-local-culture-matters-in-disability-services.html", "title": "Why Local Culture Matters When Designing Disability Services | Casa de SAM Blog"},
 "/blog/autism-services-in-paraguay-beyond-childhood.html": {"path": "/blog/autism-services-in-paraguay-beyond-childhood.html", "title": "Autism Services in Paraguay: What Families Need Beyond Childhood | Casa de SAM Blog"},
 "/blog/missing-middle-between-family-care-and-institutional-care.html": {"path": "/blog/missing-middle-between-family-care-and-institutional-care.html", "title": "The Missing Middle Between Family Care and Institutional Care | Casa de SAM Blog"},
 "/blog/building-a-better-future-for-adults-with-disabilities-in-paraguay.html": {"path": "/blog/building-a-better-future-for-adults-with-disabilities-in-paraguay.html", "title": "Building a Better Future for Adults With Disabilities in Paraguay | Casa de SAM Blog"},
