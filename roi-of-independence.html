@@ -1,69 +1,172 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>The ROI of Independence | Casa de SAM</title>
-  <meta name="description" content="Details and purchase information for The ROI of Independence, a Casa de SAM planning guide and workbook for families.">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="canonical" href="https://casadesam.org/roi-of-independence">
-  <meta property="og:title" content="The ROI of Independence | Casa de SAM">
-  <meta property="og:description" content="A complete planning guide and workbook in English and Spanish for families evaluating the costs and returns of an independence goal.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://casadesam.org/roi-of-independence">
-  <meta name="twitter:card" content="summary">
-  <link rel="stylesheet" href="css/main.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The ROI of Independence | Casa de SAM</title>
+<meta name="description" content="A practical planning workbook for families deciding whether an independence goal is worth the time, effort, and support it requires. English and Spanish PDF editions.">
+<link rel="canonical" href="https://casadesam.org/roi-of-independence">
+<meta property="og:url" content="https://casadesam.org/roi-of-independence">
+<meta property="og:title" content="The ROI of Independence | Casa de SAM">
+<meta property="og:description" content="A parent-to-parent guide to weighing the possible value and full cost of an independence goal, with English and Spanish PDF editions.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://casadesam.org/assets/workbooks/roi/roi-product.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/css/main.css">
+<style>
+:root{scroll-behavior:smooth}
+body{font-size:17px}
+.skip{position:absolute;top:-80px;left:12px;background:white;padding:12px;z-index:10}
+.skip:focus{top:10px}
+.sam-nav-inner{max-width:1120px}
+.sam-nav-links{flex-wrap:wrap}
+.wrap{max-width:1120px;margin:auto;padding:0 28px}
+.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:56px;padding-top:68px;padding-bottom:72px}
+.hero h1{font-size:clamp(2.5rem,4.1vw,3.75rem);letter-spacing:-.035em;margin:14px 0 25px;line-height:1.09;font-style:italic}
+.hero .lead{font-size:23px;line-height:1.4;color:#244844;font-weight:600;margin-bottom:23px}
+.hero p{max-width:540px}
+.hero img{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 15px 45px #26333116}
+.eyebrow{color:var(--sam-olive);text-transform:uppercase;letter-spacing:.09em;font-size:12px;font-weight:650}
+.meta{font-size:14px;color:var(--sam-mute);margin:16px 0 22px}
+.button{display:inline-flex;align-items:center;justify-content:center;padding:13px 23px;border-radius:99px;background:var(--sam-earth);color:white;text-decoration:none;font:600 16px/1.4 system-ui;border:0}
+.button:hover{background:#a94725}
+.textlink{color:#8d3f24;text-underline-offset:4px}
+.hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:19px}
+.section{padding:66px 0;border-top:1px solid var(--sam-line)}
+.section h2{font-size:30px;letter-spacing:-.02em;margin:9px 0 23px}
+.section h3{font-size:21px;margin:0 0 10px;color:#244844}
+.intro{max-width:760px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.step{display:flex;align-items:center;gap:15px;color:var(--sam-olive);font-size:12px;letter-spacing:.07em;text-transform:uppercase;font-weight:700;margin-bottom:14px}
+.step span{height:34px;width:34px;border:1px solid #b5c2ae;border-radius:50%;display:grid;place-items:center}
+.topics{list-style:none;padding:0;margin:27px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+.topics li{padding:21px 0;border-top:1px solid #cbd3c5}
+.topics strong{display:block;margin-bottom:5px;color:#244844;font-size:18px}
+.topics p{font-size:16px;margin:0}
+.quiet{background:#eef0e8}
+.outcomes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px}
+.outcome{padding:24px 22px;border-top:2px solid #a7b39f;background:#ffffff80}
+.outcome h3{margin-bottom:9px}
+.outcome p{margin:0;font-size:16px}
+.purchase{padding:32px 35px}
+.purchase h2{margin:10px 0 19px}
+.purchase .price{font-size:44px;font-weight:650;color:#244844;line-height:1.2;margin-bottom:5px}
+.purchase .price small{font-size:15px;font-weight:400}
+.purchase .button{margin:15px 0 12px}
+.purchase .billing{font-size:14px;color:#53605b;margin:20px 0 0}
+.facts{display:flex;gap:8px 26px;flex-wrap:wrap;list-style:none;padding:0;font-size:14px;color:#244844}
+.faq{max-width:850px}
+.faq details{border-bottom:1px solid #d5dbcf;padding:20px 0}
+.faq summary{font-weight:600;color:#244844;cursor:pointer;padding-right:12px}
+.faq details p{margin:15px 0 2px;font-size:16px}
+.sam-footer{padding:38px 20px}
+.sam-footer p{margin:0 0 8px}
+.sam-footer a{color:#38583d}
+.small{font-size:14px;color:var(--sam-mute)}
+.disclaimer{max-width:800px;font-size:14px;color:var(--sam-mute);margin-top:28px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #244844;outline-offset:5px}
+section[id]{scroll-margin-top:30px}
+@media(max-width:850px){.hero{gap:30px}.hero h1{font-size:40px}.hero .lead{font-size:20px}.two{gap:30px}.outcomes{gap:15px}}
+@media(max-width:650px){body{font-size:16px}.wrap{padding:0 22px}.hero{grid-template-columns:1fr;padding-top:40px;padding-bottom:45px;gap:35px}.hero h1{font-size:43px}.hero img{max-width:500px;margin:auto}.section{padding:43px 0}.two,.topics,.outcomes{grid-template-columns:1fr;gap:24px}.topics{gap:0}.section h2{font-size:27px}.purchase{padding:26px 23px}.sam-nav-inner{padding:17px 22px;gap:15px;flex-wrap:wrap}.sam-nav-links{gap:16px;font-size:14px}.hero-actions{gap:16px}.button{font-size:15px}}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-  <header class="sam-nav">
-    <div class="sam-nav-inner">
-      <a class="sam-brand" href="index.html">Casa de SAM</a>
-      <nav class="sam-nav-links" aria-label="Primary navigation">
-        <a href="mission.html">Mission</a>
-        <a href="timeline.html">The Long View</a>
-        <a href="blog.html">Blog</a>
-        <a href="current.html">Current</a>
-      <a href="/store">Store</a>
-        <a href="/board">Board</a>
-      </nav>
-    </div>
-  </header>
-  <main class="sam-section">
-    <p class="sam-kicker">Casa de SAM planning workbook</p>
-    <h1><em>The ROI of Independence</em></h1>
-    <div class="sam-divider"></div>
-    <p><strong>A planning guide and workbook for families.</strong></p>
-    <p>
-      This workbook helps families examine the time, money, stress, support,
-      opportunity cost, choice, safety, relationships, and joy connected to an
-      independence goal. It offers a framework for thinking clearly without
-      pretending that one family's answer should become another family's plan.
-    </p>
-    <div class="product-purchase sam-callout">
-      <p class="product-format">English + Spanish PDFs • $4.99</p>
-      <h2>Purchase <em>The ROI of Independence</em></h2>
-      <p>
-        Your purchase includes both the English and Spanish editions of the complete
-        planning guide and workbook, with teaching exercises, worked examples, a
-        reusable decision matrix, an annual review, and notes. Both PDFs are
-        delivered together in one email.
-      </p>
-      <a
-        class="blog-cta-button"
-        href="https://buy.stripe.com/dRm4gy3JO13FaNCamCaIM03"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Buy both PDF editions for $4.99
-      </a>
-      <p class="product-billing-note">
-        Secure checkout is provided by Stripe. Your card statement will show
-        Your Scripture Companion, Amie Marse's personal company. Casa de SAM is
-        not yet a registered nonprofit and is not accepting donations.
-      </p>
-    </div>
-    <p class="sam-note"><a href="current.html">Return to the September 2026 update</a></p>
-  </main>
-  <footer class="sam-footer">Casa de SAM • Paraguay • Opening March 16, 2035</footer>
-  <script src="/js/gustavo.js"></script>
+<a class="skip" href="#main">Skip to content</a>
+<header class="sam-nav"><div class="sam-nav-inner"><a class="sam-brand" href="https://casadesam.org/">Casa de SAM</a><nav class="sam-nav-links" aria-label="Primary navigation"><a href="https://casadesam.org/mission">Mission</a><a href="https://casadesam.org/timeline">The Long View</a><a href="https://casadesam.org/blog">Blog</a><a href="https://casadesam.org/current">Current</a><a href="/store">Store</a><a href="/board">Board</a></nav></div></header>
+<main id="main">
+<section class="hero wrap" aria-labelledby="title">
+<div>
+<p class="eyebrow">Casa de SAM planning workbook · 01</p>
+<h1 id="title">The ROI of<br>Independence</h1>
+<p class="lead">Is this goal worth what it costs?</p>
+<p>Families are often encouraged to teach a new skill as a step toward independence. But the real question is what a goal may add to this person’s life—and what it asks of the person and family.</p>
+<p>This workbook helps you look at the whole picture for one goal, without assuming that the same answer fits every person.</p>
+<p class="meta">English + Spanish editions · Digital PDFs</p>
+<div class="hero-actions"><a class="button" href="https://buy.stripe.com/dRm4gy3JO13FaNCamCaIM03" target="_blank" rel="noopener noreferrer">Buy both PDF editions · $4.99</a><a class="textlink" href="#inside">See what’s included</a></div>
+</div>
+<img src="/assets/workbooks/roi/roi-product.jpg" width="1254" height="1254" alt="The ROI of Independence workbook product image, with a book mockup and planning activities." fetchpriority="high">
+</section>
+<section class="section quiet">
+<div class="wrap">
+<div class="intro">
+<p class="eyebrow">A different way to ask</p>
+<h2>Does this goal add enough value to be worth what it asks?</h2>
+<p>Independence is not a score, and no single skill is automatically the right goal for every person. Consider what the skill could make possible in everyday life—and what matters to the person who would be learning it.</p>
+</div>
+<div class="two" style="margin-top:30px">
+<div><p class="step"><span>01</span> Understand the return</p><h3>What could change for this person?</h3><p>Think about whether a skill could support safety, choice, relationships, joy, communication, or access to everyday activities. Name the difference you hope it will make.</p></div>
+<div><p class="step"><span>02</span> Count the whole investment</p><h3>Include more than money.</h3><p>Time, practice, support, materials, stress, and opportunity cost all matter. So does how the work affects the person, family relationships, and other priorities.</p></div>
+</div>
+<div class="sam-callout" style="margin-top:32px"><h3>One family’s answer is not another family’s plan.</h3><p style="margin:0">The workbook offers a way to think through a decision. It does not tell you which goals to choose or assume that doing a skill alone is always the best outcome.</p></div>
+</div>
+</section>
+<section class="section" id="inside">
+<div class="wrap">
+<p class="eyebrow">Inside the workbook</p>
+<h2>A framework you can use again.</h2>
+<p class="intro">Teaching exercises and worked examples help you examine a goal. The decision matrix helps you compare its likely value with its full cost, and the review pages make it easier to return to the question as circumstances change.</p>
+<ul class="topics">
+<li><strong>Teaching exercises</strong><p>Guided prompts help you define the goal and consider what the person may gain from it.</p></li>
+<li><strong>Worked examples</strong><p>See how the framework can be applied to real planning questions without treating one family’s answer as universal.</p></li>
+<li><strong>A reusable decision matrix</strong><p>Set out the possible benefits and costs side by side to make the trade-offs easier to discuss.</p></li>
+<li><strong>The full cost of a goal</strong><p>Consider time, money, stress, support, opportunity cost, choice, safety, relationships, and joy.</p></li>
+<li><strong>Room for notes</strong><p>Keep the reasoning, questions, and next steps connected to the goal you are considering.</p></li>
+<li><strong>An annual review</strong><p>Revisit the decision as the person’s priorities, daily life, or available support changes.</p></li>
+</ul>
+</div>
+</section>
+<section class="section quiet">
+<div class="wrap">
+<div class="intro">
+<p class="eyebrow">After you weigh the trade-offs</p>
+<h2>A useful answer can change over time.</h2>
+<p>The point is not to make every goal look worthwhile. It is to make a decision that fits the person and the circumstances, then revisit it when something important changes.</p>
+</div>
+<div class="outcomes">
+<article class="outcome"><h3>Continue</h3><p>Keep working toward a goal when its possible benefits matter to the person and justify the resources it requires.</p></article>
+<article class="outcome"><h3>Adapt</h3><p>Change the goal, teaching approach, or supports when the aim still matters but the current path carries too much cost.</p></article>
+<article class="outcome"><h3>Pause or choose another priority</h3><p>It is reasonable to revisit a goal later or use limited time and energy elsewhere when that better fits the person’s life.</p></article>
+</div>
+</div>
+</section>
+<section class="section" id="purchase">
+<div class="wrap two">
+<div>
+<p class="eyebrow">One purchase · two editions</p>
+<h2>Bring the whole question into one conversation.</h2>
+<p>A practical planning guide for families thinking through the costs and possible returns of an independence goal.</p>
+<p>Use the exercises, examples, matrix, and review pages at your own pace. You can start with one goal and return to the framework when priorities or support needs change.</p>
+<a class="textlink" href="/store">Browse both Casa de SAM workbooks</a>
+</div>
+<div class="purchase sam-callout">
+<p class="eyebrow">English + Spanish PDFs</p>
+<h2><em>The ROI of Independence</em></h2>
+<p class="price">$4.99 <small>USD · one-time purchase</small></p>
+<p class="small">Plus applicable tax</p>
+<ul class="facts"><li>Teaching exercises</li><li>Worked examples</li><li>Reusable decision matrix</li><li>Annual review</li></ul>
+<p>Includes both PDF editions. They are delivered together in one email after payment is confirmed.</p>
+<a class="button" id="purchase-button" href="https://buy.stripe.com/dRm4gy3JO13FaNCamCaIM03" target="_blank" rel="noopener noreferrer" aria-describedby="purchase-status">Buy both PDF editions · $4.99</a>
+<p id="purchase-status" class="small">After payment is confirmed, both PDF editions are delivered together in one email to the address used at checkout.</p>
+<p class="billing">Secure checkout is provided by Stripe. Your card statement will show Your Scripture Companion, Amie Marse’s personal company. This is a digital product purchase, not a charitable donation.</p>
+</div>
+</div>
+</section>
+<section class="section">
+<div class="wrap faq">
+<p class="eyebrow">Before you begin</p>
+<h2>A few practical questions.</h2>
+<details><summary>Does this workbook tell me which goal to choose?</summary><p>No. It gives you a structured way to think through the possible value and full cost of a goal. Your loved one’s preferences, communication, circumstances, and available support matter to the decision.</p></details>
+<details><summary>Does every independence goal have to be pursued?</summary><p>No. Independence is not a score or a requirement for dignity. The framework can help you consider whether a particular goal is worth its cost for this person.</p></details>
+<details><summary>Is this only about teaching daily living skills?</summary><p>The workbook is for families evaluating an independence goal. The useful return will depend on the person and the goal you are considering.</p></details>
+<details><summary>Does the workbook provide professional advice?</summary><p>No. It is an educational planning tool, not medical, legal, benefits, or financial advice. Ask qualified professionals about your own situation.</p></details>
+<details><summary>What comes with the purchase?</summary><p>The purchase includes the English and Spanish PDF editions of the workbook. Both are delivered together in one email after payment is confirmed.</p></details>
+<details><summary>Is this a donation to Casa de SAM?</summary><p>No. It is a digital product purchase. Casa de SAM is not yet a registered nonprofit and is not accepting donations.</p></details>
+<p class="disclaimer">Educational planning material from one parent to another. The workbook helps families think through one goal; it does not promise that a skill can be learned or that a particular outcome will follow.</p>
+</div>
+</section>
+</main>
+<footer class="sam-footer"><p><strong>Freedom with support. Joy as part of care. A home for lifetimes.</strong></p><p>Casa de SAM · Paraguay</p><a href="https://casadesam.org/if-something-happened-tonight">Explore <em>If Something Happened Tonight</em></a> · <a href="https://casadesam.org/current">Current project update</a></footer>
+<script src="/js/gustavo.js"></script>
 </body>
 </html>
