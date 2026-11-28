@@ -1,28 +1,18 @@
 const blogCtas = {
 top: `
   <section class="blog-cta blog-cta-top" data-cta-slot="top">
-    <p class="blog-cta-label">Planning Workbooks</p>
-    <h2 class="blog-cta-title">Two practical workbooks are now available in the Casa de SAM Store.</h2>
+    <p class="blog-cta-label">Planning for your loved one</p>
+    <h2 class="blog-cta-title">Looking for help making decisions for your loved one?</h2>
     <p class="blog-cta-copy">
-      <em>The ROI of Independence</em> helps families weigh the value and costs of a goal.
-      <em>If Something Happened Tonight</em> helps organize emergency information and plan
-      continuity of care. Each workbook includes English and Spanish PDF editions.
+      <em>The ROI of Independence</em> walks through how I decided to best use my energy
+      for Sam’s future. <em>If Something Happened Tonight</em> is a practical, self-paced
+      guide to preparing for a time when you may not be able to provide care.
     </p>
     <a
       class="blog-cta-button"
       href="https://casadesam.org/store"
-      lang="en"
-      hreflang="en"
     >
       Explore the Store
-    </a>
-    <a
-      class="blog-cta-button"
-      href="https://casadesam.org/store"
-      lang="es"
-      hreflang="es"
-    >
-      Explorá la tienda
     </a>
   </section>
 `,
