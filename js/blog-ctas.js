@@ -1,29 +1,28 @@
 const blogCtas = {
 top: `
   <section class="blog-cta blog-cta-top" data-cta-slot="top">
-    <p class="blog-cta-label">About Casa de SAM</p>
-    <h2 class="blog-cta-title">Casa de SAM is a developing lifelong residential community in Paraguay.</h2>
+    <p class="blog-cta-label">Planning Workbooks</p>
+    <h2 class="blog-cta-title">Two practical workbooks are now available in the Casa de SAM Store.</h2>
     <p class="blog-cta-copy">
-      We are building a long-term vision where adults with developmental disabilities
-      can live with safety, dignity, and meaningful daily life. We believe joyful living
-      is inherently valuable. Our promise to families is that, once a resident is fully
-      accepted, Casa de SAM will care for their adult child for life.
+      <em>The ROI of Independence</em> helps families weigh the value and costs of a goal.
+      <em>If Something Happened Tonight</em> helps organize emergency information and plan
+      continuity of care. Each workbook includes English and Spanish PDF editions.
     </p>
     <a
       class="blog-cta-button"
-      href="https://casadesam.org/casa-de-sam-vision.pdf"
+      href="https://casadesam.org/store"
       lang="en"
       hreflang="en"
     >
-      Read Our Full Vision in English (PDF)
+      Explore the Store
     </a>
     <a
       class="blog-cta-button"
-      href="https://casadesam.org/casa-de-sam-vision-es.pdf"
+      href="https://casadesam.org/store"
       lang="es"
       hreflang="es"
     >
-      Leé nuestra visión completa en español (PDF)
+      Explorá la tienda
     </a>
   </section>
 `,
